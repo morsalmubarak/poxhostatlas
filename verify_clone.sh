@@ -14,7 +14,7 @@
 
 set -uo pipefail   # NOT -e: we want to report every failure, not stop at the first
 
-REPO_URL="${1:-https://github.com/mubarsad012/poxhostatlas.git}"
+REPO_URL="${1:-https://github.com/morsalmubarak/poxhostatlas.git}"
 WORK="$(mktemp -d)"; trap 'rm -rf "$WORK"' EXIT
 PASS=0; FAIL=0
 ok()   { printf '  \033[32mPASS\033[0m  %s\n' "$1"; PASS=$((PASS+1)); }

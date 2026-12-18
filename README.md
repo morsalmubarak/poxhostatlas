@@ -2,8 +2,9 @@
 
 **A reproducible cross-study atlas of host gene-expression remodeling during poxvirus infection**
 
-- Author: Morsal Mubarak (Justice High School, Falls Church, VA) · [morsalmubarak9@gmail.com](mailto:morsalmubarak9@gmail.com)
-- Mentor / last author: Deon Nguyen (Arizona State University, Tempe, AZ)
+- **Author:** Morsal Mubarak (Justice High School, Falls Church, VA)
+- **Contact:** [morsalmubarak9@gmail.com](mailto:morsalmubarak9@gmail.com)
+- **Mentor / last author:** Deon Nguyen (Arizona State University, Tempe, AZ)
 - OpenBio Student Research Institute · computational secondary analysis
 - Full write-up: `docs/manuscript/PoxHostAtlas_manuscript.pdf` · `docs/manuscript/PoxHostAtlas_supplementary.pdf`
 
